@@ -10,6 +10,7 @@ The render passed HyperFrames lint, runtime, layout and contrast checks. FFprobe
 
 ## Production workflow and references
 
+- [New project layout and handoff](projects/README.md) explains where to put a shot, its assets and its Resolve exports.
 - [Production playbook](WORKFLOW.md) combines Maciej’s asset and revision system with the professional workflows below.
 - [Local editing vault](editing-vault/README.md) routes each format to the right playbook and visual craft notes.
 - [Complete chapter notes](MACIEJ-VIDEO-NOTES.md) walk through the full transcript with timestamps and how each practice transfers.

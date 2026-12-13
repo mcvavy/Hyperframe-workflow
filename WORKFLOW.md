@@ -4,7 +4,7 @@ Use this for original technical explainers, especially a 5–15-second insert in
 
 ## Choose the workflow for the deliverable
 
-Start from the [local editing vault](editing-vault/README.md). Pick the format, open the relevant craft notes, and put episode-specific choices in the shot brief.
+Create a [production folder](projects/README.md) for the standalone graphic or episode. Pick the format, open the relevant notes in the [local editing vault](editing-vault/README.md), and put episode-specific choices in the shot brief.
 
 | Workflow | What to approve first | What to build and review |
 | --- | --- | --- |
