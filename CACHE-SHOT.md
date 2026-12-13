@@ -58,7 +58,8 @@ Use this with the existing [editable scene](compositions/diagram.html), [render]
 # [Shot name]
 - Viewer and question:
 - Claim and source:
-- Resolve timeline in/out, spoken cue and surrounding context:
+- Script passage and narration source (cut version and transcript range or Resolve marker):
+- Resolve timeline in/out, exact spoken cue and surrounding context:
 - Format, aspect ratio and frame rate:
 - Visual reference URL, time range and observed technique:
 - Hero frame and what it proves:

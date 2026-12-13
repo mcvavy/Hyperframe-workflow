@@ -26,7 +26,7 @@ Production folders here are local by default. The parent GitHub repository is pu
 
 ## Run one shot through the workflow
 
-1. **Mark the cue in Resolve.** Note the episode timeline in/out and the exact words that trigger the visual. Record delivery size and frame rate and whether the shot fills the frame or goes over footage.
+1. **Script, record and mark the cue in Resolve.** Use the script to flag phrases that need a visual. Cut the spoken take, then mark the actual cue by ear or use a timecoded transcript to find it. Note episode in/out, delivery size and frame rate, and whether the shot fills the frame or goes over footage.
 2. **Write the brief.** Give the agent the one claim the viewer should understand, the source evidence, the assets already available, and the reference clip and timestamp if useful. For an undecided treatment, use `$hyperframes-shot-direction` to compare rough concepts before selecting one.
 3. **Build the shot.** Review its setup and payoff, then implement it in HyperFrames. The shot starts at its own time zero. Keep the Resolve placement time in the brief and match the shot duration to its slot. Give versions consistent names such as `cache-route-v01.mp4`.
 4. **Review and place it.** Use `$hyperframes-shot-review` on the preview or export. Bring the reviewed version into Resolve and check it with the actual narration, neighbouring shots and captions. When an overlay needs transparency, verify that the rendered file preserves it in the target edit.

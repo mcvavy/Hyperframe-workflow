@@ -17,7 +17,11 @@ The first two routes are for channel production. A reference or effect study bui
 
 ## 1. Cut the story and mark the shot
 
-Work from a scratch or edited narration in DaVinci Resolve. Mark the sentence where the viewer needs to see a system, change, or piece of evidence. Record the Resolve timeline in/out, the insert’s duration, the spoken cue, and a little context on either side in the shot brief. Add source clip timecode when it helps locate the take. Use a transcript to locate the cue, then verify it against the current take. Keep the shot clock separate from the episode clock. Write who watches it and what they should understand after one watch.
+Write the script or outline and mark the phrases where a graphic would help the viewer see a mechanism, compare states, or understand evidence. Use those phrases to sketch the visual before recording. A scratch narration gives you a first pass at the pacing.
+
+Record the narration or A-roll and make a rough cut in DaVinci Resolve. For timing the graphic, work from that cut. A timecoded transcript helps when the delivery differs from the script, the speaker improvises, or there are many cues to find. For a short scripted passage, you can keep the script and mark the actual spoken words by ear in Resolve. If you transcribe raw footage, locate the cue again in the edited timeline before handing it off.
+
+Put the Resolve timeline in/out, insert duration, exact spoken cue, and a little context on either side in the shot brief. Record the cut version if timing may change. Keep the shot clock separate from the episode clock. For example, if the insert starts at 01:12.00 and you say “stores a copy” at 01:16.50, the HyperFrames cue lands at 4.50 seconds within the shot. Write who watches it and what they should understand after one watch.
 
 Choose the format and treatment independently:
 
