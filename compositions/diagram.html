@@ -1,0 +1,125 @@
+<template>
+  <style>
+    #root {
+      --paper: #f4f0e8;
+      --ink: #18202d;
+      --muted: #4c5966;
+      --blue: #233cbb;
+      --line: #a7adb6;
+      --white: #fffdf8;
+      --sans: system-ui, sans-serif;
+      --mono: ui-monospace, monospace;
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--sans);
+    }
+    * { box-sizing: border-box; }
+    .stage { position: absolute; inset: 112px 210px; }
+    .kicker, .state, .node-name {
+      font: 700 28px/1.15 var(--mono);
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    .kicker { margin: 0 0 24px; color: var(--blue); }
+    h1 { margin: 0; font-size: 126px; line-height: 1.04; letter-spacing: -.075em; font-weight: 760; }
+    .divider { position: absolute; top: 224px; width: 100%; height: 2px; background: var(--line); }
+    .state { position: absolute; top: 279px; left: 0; margin: 0; color: var(--blue); }
+    .route { position: absolute; left: 0; top: 356px; width: 1500px; height: 276px; }
+    .rail { position: absolute; top: 137px; width: 300px; height: 3px; background: var(--line); }
+    .rail.first { left: 300px; }
+    .rail.second { left: 900px; }
+    .node {
+      position: absolute; top: 44px; width: 300px; height: 188px; padding: 34px 32px;
+      background: var(--white); border: 3px solid var(--ink); border-radius: 14px;
+    }
+    #client { left: 0; }
+    #cache { left: 600px; }
+    #database { left: 1200px; }
+    .node-name { display: block; margin-bottom: 15px; }
+    .node-detail { position: absolute; left: 32px; top: 87px; font-size: 33px; font-weight: 550; color: var(--muted); }
+    .token {
+      position: absolute; z-index: 2; top: 125px; left: 287px;
+      width: 26px; height: 26px; border: 3px solid var(--paper); border-radius: 50%;
+      background: var(--blue);
+    }
+    .copy {
+      position: absolute; top: 676px; left: 0; margin: 0;
+      max-width: 1390px; font-size: 55px; line-height: 1.12; font-weight: 620; letter-spacing: -.035em;
+    }
+    .late { visibility: hidden; }
+  </style>
+  <div id="root" data-composition-id="diagram" data-width="1920" data-height="1080">
+    <section class="stage">
+      <p class="kicker">Caching</p>
+      <h1>Why cache hits are faster</h1>
+      <div class="divider" aria-hidden="true"></div>
+      <p id="miss" class="state">First request · Cache miss</p>
+      <p id="hit" class="state late">Second request · Cache hit</p>
+
+      <div class="route">
+        <div class="rail first" id="cache-rail" aria-hidden="true"></div>
+        <div class="rail second" id="origin-rail" aria-hidden="true"></div>
+        <div id="client" class="node">
+          <span class="node-name">Client</span>
+          <span class="node-detail">Asks for data</span>
+        </div>
+        <div id="cache" class="node">
+          <span class="node-name">Cache</span>
+          <span id="cache-empty" class="node-detail">Empty</span>
+          <span id="cache-stored" class="node-detail late">Copy stored</span>
+        </div>
+        <div id="database" class="node">
+          <span class="node-name">Database</span>
+          <span id="db-lookup" class="node-detail">Source of data</span>
+          <span id="db-idle" class="node-detail late">Idle</span>
+        </div>
+        <div id="client-token" class="token late" aria-hidden="true"></div>
+        <div id="origin-token" class="token late" aria-hidden="true"></div>
+      </div>
+
+      <p id="intro-copy" class="copy">The cache starts empty.</p>
+      <p id="miss-copy" class="copy late">The cache fetches the data and stores a copy.</p>
+      <p id="hit-copy" class="copy late">The same request comes in again.</p>
+      <p id="payoff-copy" class="copy late">This time, the response skips the database.</p>
+    </section>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    const seconds = (frame) => frame / 30;
+
+    // The two rails each span 300 px. The second starts 600 px to the right.
+    tl.set("#origin-token", { x: 600 }, 0);
+    tl.set("#client-token", { autoAlpha: 1 }, seconds(30));
+    tl.to("#client-token", { x: 300, duration: seconds(21), ease: "none" }, seconds(30));
+    tl.set("#client-token, #intro-copy", { autoAlpha: 0 }, seconds(54));
+    tl.set("#miss-copy", { autoAlpha: 1 }, seconds(54));
+
+    tl.set("#origin-token", { autoAlpha: 1 }, seconds(60));
+    tl.to("#origin-token", { x: 900, duration: seconds(24), ease: "none" }, seconds(60));
+    tl.to("#origin-token", { x: 600, duration: seconds(24), ease: "none" }, seconds(111));
+    tl.set("#origin-token, #cache-empty", { autoAlpha: 0 }, seconds(135));
+    tl.set("#cache-stored", { autoAlpha: 1 }, seconds(135));
+    tl.to("#cache", { borderColor: "#233cbb", duration: seconds(8), ease: "power2.out" }, seconds(135));
+    tl.set("#client-token", { x: 300, autoAlpha: 1 }, seconds(144));
+    tl.to("#client-token", { x: 0, duration: seconds(21), ease: "none" }, seconds(144));
+    tl.set("#client-token", { autoAlpha: 0 }, seconds(165));
+
+    // Preserve the diagram across the comparison so the changed path reads immediately.
+    tl.set("#miss, #miss-copy, #db-lookup", { autoAlpha: 0 }, seconds(204));
+    tl.set("#hit, #hit-copy, #db-idle", { autoAlpha: 1 }, seconds(204));
+    tl.to("#origin-rail", { opacity: .35, duration: seconds(10), ease: "power2.out" }, seconds(204));
+    tl.set("#client-token", { x: 0, autoAlpha: 1 }, seconds(234));
+    tl.to("#client-token", { x: 300, duration: seconds(21), ease: "none" }, seconds(234));
+    tl.to("#client-token", { x: 0, duration: seconds(21), ease: "none" }, seconds(270));
+    tl.set("#client-token, #hit-copy", { autoAlpha: 0 }, seconds(291));
+    tl.set("#payoff-copy", { autoAlpha: 1 }, seconds(291));
+    tl.to("#cache-rail", { backgroundColor: "#233cbb", duration: seconds(8), ease: "power2.out" }, seconds(291));
+
+    tl.to({}, { duration: 14 }, 0);
+    window.__timelines["diagram"] = tl;
+  </script>
+</template>

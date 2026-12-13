@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Why a cache hit is faster</title>
+  <script src="assets/gsap.min.js"></script>
+  <style>
+    body { margin: 0; background: #f4f0e8; }
+    #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="cache-hit" data-start="0" data-duration="14"
+        data-width="1920" data-height="1080" data-fps="30">
+    <div id="diagram" class="clip" data-start="0" data-duration="14" data-track-index="0"
+         data-track-kind="graphics" data-composition-id="diagram"
+         data-composition-src="compositions/diagram.html" data-width="1920" data-height="1080"></div>
+  </main>
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines["cache-hit"] = gsap.timeline({ paused: true });
+  </script>
+</body>
+</html>
