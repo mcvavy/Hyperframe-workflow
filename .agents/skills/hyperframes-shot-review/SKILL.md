@@ -13,10 +13,16 @@ Read the shot brief, cue sheet and selected style notes. Identify the exact expo
 - Watch the shot muted and ask what a viewer can tell from the pictures. Verify factual values, directional arrows, causal order, labelled assumptions and consistent chart scales against the brief or source. Check that a source snippet is legible and actually proves the adjacent claim.
 - Inspect at intended viewing size and, when available, in the DaVinci Resolve cut against the actual narration and neighbouring shots. Check the presenter and caption areas and whether the eye goes to the key evidence first. Compare successive states for unwanted layout shifts. Flag badges, extra copy or animated effects when they make a specific cue harder to read.
 - Identify what caused a weak beat before prescribing a fix. Change the composition if the setup and payoff look too similar. Change timing when the design reads in stills but lands late. Change the evidence when the graphic looks polished but the claim is unsupported.
+- For a motion defect, step through the decoded frames around it and compare them with the expected cue. If the export has the intended poses and spacing but live preview drops frames, use [GSAP Performance](../gsap-performance/SKILL.md) to investigate rendering cost.
 
 ## Check the delivery file
 
 For final delivery, use the [local export verifier](scripts/verify-video.mjs) on the actual project export. Pass the expected duration, dimensions and frame rate from the brief, plus `--alpha` or `--no-audio` when appropriate. See the [example command](../../../editing-vault/COMMUNITY-SKILLS.md#check-an-export). Judge the actual composite and narration cues in Resolve if available.
+
+## Upstream and updates
+
+- The export verifier comes from [HyperFrames Video Polish at the vendored revision](https://github.com/rocksstarcode/hyperframes-video-polish/tree/6a17e1a82cfdc75e17bf1326bf3523b778790277). Check [the upstream project](https://github.com/rocksstarcode/hyperframes-video-polish) before replacing the script. Its [MIT license](scripts/LICENSE-video-polish-qa) is bundled.
+- The shared-object seam check was adapted from [Vox Explainer at the reviewed revision](https://github.com/heygen-com/hyperframes-community-skills/tree/ba7a0bb6d3567d124c51f6074625043bfe0b32eb/skills/vox-explainer). Check [the current community skill](https://github.com/heygen-com/hyperframes-community-skills/tree/main/skills/vox-explainer).
 
 ## Report and verify changes
 

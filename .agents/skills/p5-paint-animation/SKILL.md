@@ -148,3 +148,7 @@ node render-video.mjs clip.mov out.mp4 \
 
 `references/flows.md` has full worked recipes; `references/gotchas.md` is the
 list of failure modes already hit so you don't hit them again.
+
+## Upstream and updates
+
+Vendored from [HeyGen's HyperFrames community collection at the reviewed revision](https://github.com/heygen-com/hyperframes-community-skills/tree/ba7a0bb6d3567d124c51f6074625043bfe0b32eb/skills/p5-paint-animation) under the bundled [Apache 2.0 license](LICENSE). Check [the current community skill](https://github.com/heygen-com/hyperframes-community-skills/tree/main/skills/p5-paint-animation).

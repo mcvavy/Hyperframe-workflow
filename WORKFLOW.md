@@ -73,7 +73,7 @@ Build from the accepted plan. Use the built-in `hyperframes` skill for authoring
 | Preview a style | Actual assets, claim and style notes | Comparable setup and payoff stills |
 | Save a style or effect | Approved stills or animation plus the working source | A small style card or reusable component with an example |
 
-Keep the implementation seekable and editable. Give the shot and its important elements stable IDs. Drive each action from the timeline and wire delivery settings to the project. Local assets and explicit frames make before/after comparisons useful.
+Keep the implementation seekable and editable. Give the shot and its important elements stable IDs. Drive each action from the timeline and wire delivery settings to the project. For GSAP, use [Core](.agents/skills/gsap-core/SKILL.md) to choose tweens and eases, and [Timeline](.agents/skills/gsap-timeline/SKILL.md) to name spoken cues at shot-relative times. Use [Performance](.agents/skills/gsap-performance/SKILL.md) when heavy elements make a preview stutter. Local assets and explicit frames make before/after comparisons useful.
 
 Use one editing surface at a time for a given composition. After reviewing changes in the desktop app, read the current project and its latest notes before resuming in the coding agent. In the preview, select the element, draw over the region, or mark a time range. Queue feedback together when changes are independent. Lead with the defect and what should happen on screen:
 

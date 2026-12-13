@@ -22,7 +22,7 @@ Open this repository as the Codex project. Use `$hyperframes-shot-direction` to 
 
 [Shot direction](.agents/skills/hyperframes-shot-direction/SKILL.md) · [Shot review](.agents/skills/hyperframes-shot-review/SKILL.md) · [Technical explainer reference study](editing-vault/TECHNICAL-EXPLAINER-REFERENCES.md)
 
-The [community skills notes](editing-vault/COMMUNITY-SKILLS.md) show when to use the handwriting skill and the export verifier.
+The [community skills notes](editing-vault/COMMUNITY-SKILLS.md) cover GitHub sources, the GSAP authoring skills, handwriting and the export verifier. Each imported skill links to its pinned source and the current upstream version.
 
 ## What to take from Maciej Dziuba’s tutorial
 

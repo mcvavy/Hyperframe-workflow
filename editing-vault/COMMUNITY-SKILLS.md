@@ -11,6 +11,22 @@ The main workflow still starts with a technical claim and the edited Resolve nar
 
 The [community catalog](https://github.com/heygen-com/hyperframes-community-skills) also includes 3D speaker captions, session films, foldable-phone comparisons, Strudel music visuals and X profile cards. Those fit specific formats. The lab's standard technical insert uses the existing [direction skill](../.agents/skills/hyperframes-shot-direction/SKILL.md) and [review skill](../.agents/skills/hyperframes-shot-review/SKILL.md).
 
+## GitHub shortlist
+
+These are repository counts from the GitHub API on 13 December 2026. Relevance is judged against edited narration in Resolve, original technical graphics and a seekable render.
+
+| Repository | Stars | Forks | Lab use |
+| --- | ---: | ---: | --- |
+| [HeyGen HyperFrames](https://github.com/heygen-com/hyperframes) | 101,862 | 9,666 | Existing authoring and render workflow. |
+| [GreenSock GSAP Skills](https://github.com/greensock/gsap-skills) | 19,909 | 1,307 | Installed [Core](../.agents/skills/gsap-core/SKILL.md), [Timeline](../.agents/skills/gsap-timeline/SKILL.md) and [Performance](../.agents/skills/gsap-performance/SKILL.md). These cover tween mechanics, timing labels and preview cost. |
+| [Herk Edit Kit](https://github.com/nateherkai/herk-edit-kit) | 3,565 | 790 | Adapted topic-based coverage to choose where a graphic helps, using our own art direction. |
+| [Video Spec Builder](https://github.com/feicaiclub/video-spec-builder) | 1,101 | 129 | Adapted the revision check for cue lengths, handoffs and overlaps after a recut. |
+| [HeyGen HyperFrames Launches](https://github.com/heygen-com/hyperframes-launches) | 770 | 82 | Reference source. Compare the [PR-to-video storyboard and composition](https://github.com/heygen-com/hyperframes-launches/tree/d7ac35069d74a3a437780579b3b7fe2f3eeace5f/pr-to-video-launch) to study how the source evidence gets staged. |
+| [MotionClone](https://github.com/blixvip/MotionClone) | 722 | 77 | Reviewed as a reconstruction workflow. The lab's timed reference breakdown covers technique study for original shots. |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | 363 | 39 | Optional reference for charts and flows. Start with the lab's evidence and design system. |
+
+For the installed GSAP skills, each manifest links to the exact upstream source, the current file and the GitHub comparison. Open the changed files and review the license and any new instructions before updating. The files from Herk Edit Kit and Video Spec Builder are referenced in the [shot direction skill](../.agents/skills/hyperframes-shot-direction/SKILL.md), beside the techniques adapted from them.
+
 ## Handwriting in a Resolve edit
 
 Start with a short annotation. Decide whether it will sit on its own opaque plate or needs transparency. The supplied p5 write-on command renders an opaque MP4. If the design needs an annotation directly over footage, use a compatible transparent export or draw it in the shot's HyperFrames composition. Check the result over the actual background. The p5 renderer uses pinned npm dependencies and a compatible Chromium browser, as described in its setup notes.
