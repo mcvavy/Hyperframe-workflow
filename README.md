@@ -22,6 +22,8 @@ Open this repository as the Codex project. Use `$hyperframes-shot-direction` to 
 
 [Shot direction](.agents/skills/hyperframes-shot-direction/SKILL.md) · [Shot review](.agents/skills/hyperframes-shot-review/SKILL.md) · [Technical explainer reference study](editing-vault/TECHNICAL-EXPLAINER-REFERENCES.md)
 
+The [community skills notes](editing-vault/COMMUNITY-SKILLS.md) show when to use the handwriting skill and the export verifier.
+
 ## What to take from Maciej Dziuba’s tutorial
 
 - At **11:17** he revises individual points in the preview. Ask for a change to one object and one time range, then compare the same timestamp in the next version. [Revision chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=677s)
