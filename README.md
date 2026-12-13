@@ -18,11 +18,20 @@ The render passed HyperFrames lint, runtime, layout and contrast checks. FFprobe
 
 ## Project skills
 
-Open this repository as the Codex project. Use `$hyperframes-shot-direction` to turn a technical claim, cue and reference into a shot plan. Use `$hyperframes-shot-review` to evaluate a preview or export and identify the next useful revision. Both skills live in `.agents/skills/`. [Codex project skill locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+Open `hyperframes-motion-lab` as the Codex project so Codex discovers its `.agents/skills/` folder. Describe the job in plain English and Codex can pick skills whose descriptions match. Mention a skill by name when you want to make sure Codex uses it or want to start at a specific stage. [How Codex discovers and invokes skills](https://learn.chatgpt.com/docs/build-skills#how-chatgpt-and-codex-use-skills)
 
-[Shot direction](.agents/skills/hyperframes-shot-direction/SKILL.md) · [Shot review](.agents/skills/hyperframes-shot-review/SKILL.md) · [Technical explainer reference study](editing-vault/TECHNICAL-EXPLAINER-REFERENCES.md)
+| When | Skill | What you get |
+| --- | --- | --- |
+| You have an edited Resolve cue, a technical claim or a style reference | [`$hyperframes-shot-direction`](.agents/skills/hyperframes-shot-direction/SKILL.md) | A shot plan with evidence, visual direction and cues tied to narration. |
+| The shot plan is ready to build | `$hyperframes` with [`$gsap-core`](.agents/skills/gsap-core/SKILL.md) and [`$gsap-timeline`](.agents/skills/gsap-timeline/SKILL.md) as needed | An editable composition. Core guides individual movements and easing. Timeline sequences those movements at named cues. |
+| You need to preview, inspect or render the composition | `$hyperframes-cli` | The preview, checks or export. Use `$hyperframes-registry` when you need to find an editable block or effect. |
+| You have a preview or export and want feedback | [`$hyperframes-shot-review`](.agents/skills/hyperframes-shot-review/SKILL.md) | Timecoded notes on clarity, timing, delivery and the fit with the Resolve cut. |
+| The preview stutters or takes too long to draw | [`$gsap-performance`](.agents/skills/gsap-performance/SKILL.md) | A diagnosis of animation and layout cost. Review the actual export for pacing. |
+| A short handwritten mark would draw attention to the evidence | [`$p5-paint-animation`](.agents/skills/p5-paint-animation/SKILL.md) | An optional write-on effect. Its standard export is an opaque MP4. |
 
-The [community skills notes](editing-vault/COMMUNITY-SKILLS.md) cover GitHub sources, the GSAP authoring skills, handwriting and the export verifier. Each imported skill links to its pinned source and the current upstream version.
+Start with a shot plan when the look or timing is still open. For example, ask “Use `$hyperframes-shot-direction` to plan a graphic for this Resolve cue. Keep the key evidence visible and show me the hero frame before animating.” Once the composition exists, ask “Use `$hyperframes-shot-review` to compare this export with the cue sheet and flag anything that is hard to read or lands late.”
+
+The [production playbook](WORKFLOW.md) explains the stages in more detail. The [community skills notes](editing-vault/COMMUNITY-SKILLS.md) cover the GitHub sources and export verifier. Each imported skill links to its pinned source and the current upstream version.
 
 ## What to take from Maciej Dziuba’s tutorial
 
