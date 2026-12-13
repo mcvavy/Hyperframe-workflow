@@ -15,6 +15,12 @@ The render passed HyperFrames lint, runtime, layout and contrast checks. FFprobe
 - [Complete chapter notes](MACIEJ-VIDEO-NOTES.md) walk through the full transcript with timestamps and how each practice transfers.
 - [Worked cache shot brief](CACHE-SHOT.md) shows the asset list, style frames, cue sheet and review evidence, with a template for the next shot.
 
+## Project skills
+
+Open this repository as the Codex project. Use `$hyperframes-shot-direction` to turn a technical claim, cue and reference into a shot plan. Use `$hyperframes-shot-review` to evaluate a preview or export and identify the next useful revision. Both skills live in `.agents/skills/`. [Codex project skill locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+
+[Shot direction](.agents/skills/hyperframes-shot-direction/SKILL.md) · [Shot review](.agents/skills/hyperframes-shot-review/SKILL.md) · [Technical explainer reference study](editing-vault/TECHNICAL-EXPLAINER-REFERENCES.md)
+
 ## What to take from Maciej Dziuba’s tutorial
 
 - At **11:17** he revises individual points in the preview. Ask for a change to one object and one time range, then compare the same timestamp in the next version. [Revision chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=677s)

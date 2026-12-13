@@ -8,7 +8,7 @@ Start here when a HyperFrames shot needs project context. The vault is a local s
 | --- | --- | --- |
 | Technical insert in a longer episode | [Production playbook](../WORKFLOW.md#1-cut-the-story-and-mark-the-shot) and [worked brief](../CACHE-SHOT.md) | [Visual craft notes](VISUALS.md) for diagrams, references and overlays |
 | Standalone technical explainer | [Production variants](../WORKFLOW.md#choose-the-workflow-for-the-deliverable) | [Visual craft notes](VISUALS.md) for hero frames and first-scene review |
-| Reference study | [Visual craft notes](VISUALS.md#reference-study) | [Review the rendered video](../WORKFLOW.md#5-review-the-rendered-video) |
+| Reference study | [Visual craft notes](VISUALS.md#reference-study) | [Technical explainer reference study](TECHNICAL-EXPLAINER-REFERENCES.md) and [render review](../WORKFLOW.md#5-review-the-rendered-video) |
 
 ## Save a lesson from a revision
 

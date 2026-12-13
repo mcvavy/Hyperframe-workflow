@@ -48,6 +48,8 @@ Use this with the existing [editable scene](compositions/diagram.html), [render]
 - **At 10.00 and 13.97 s, frames 300 and 419**, the shorter path has taken the accent colour and the final line remains readable. There is no need to fill this reading hold with extra movement.
 - The existing exercise passed HyperFrames’ technical checks. The exported video has 420 frames. A narrated pass would need a new cue and mix review. No first-time viewer test is recorded for this exercise.
 
+**Review skill dry run:** At 2.33 s and 8.10 s, the blue request token is small in 360 px-wide decoded frames. The position is visible, but the viewer has to pick it out against two similar rails. Try adding contrast to the rail carrying the token during travel. Compare the same frames and verify that the node labels still lead the setup. This is a proposed visual revision.
+
 **Rule worth trying again:** When teaching a change in route or state, hold the actors’ positions across the comparison so the viewer can isolate what changed. The cache shot is the working example. Carry the technique to another scene if its visual logic fits.
 
 ## Copy into the next shot
