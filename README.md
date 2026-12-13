@@ -1,6 +1,6 @@
 # Directing motion graphics with HyperFrames
 
-A research-backed tutorial for making technical explainers with Codex or Cursor, HyperFrames, and your usual editor. The worked example is a 14-second, 1920 × 1080 diagram of a cache miss and a subsequent hit. Open [the scene](compositions/diagram.html) and [the root composition](index.html) to follow along.
+A research-backed tutorial for making technical explainers with Codex or Cursor, HyperFrames, and DaVinci Resolve. The worked example is a 14-second, 1920 × 1080 diagram of a cache miss and a subsequent hit. Open [the scene](compositions/diagram.html) and [the root composition](index.html) to follow along.
 
 **Start with one visual argument.** In this exercise the first request goes out to the database, while the second travels only as far as the cache. You can see the difference because both requests run through the same diagram. That choice does more explaining than any entrance effect could.
 
@@ -26,7 +26,7 @@ Open this repository as the Codex project. Use `$hyperframes-shot-direction` to 
 - At **11:17** he revises individual points in the preview. Ask for a change to one object and one time range, then compare the same timestamp in the next version. [Revision chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=677s)
 - At **14:17** he brings in his own assets. For your channel, use a capture from your actual demo, its real terminal output, or a diagram you can defend technically. This makes the picture specific to the episode. [Assets chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=857s)
 - At **22:43** he distinguishes between a video’s format and its look. A narrated systems explainer is a format. Pastel surfaces, handwritten annotations and moving request dots are visual choices. Keep timestamped reference notes describing what each choice does. At **27:07** he describes keeping those references and decisions in a vault. Three Markdown files beside your project are enough to start. [References chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=1363s) · [Memory chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=1627s)
-- At **31:35** he says he prefers making long-form trimming decisions in Premiere Pro. The equivalent on your setup is to cut the explanation in Kdenlive, then use HyperFrames for the shots where graphics do explanatory work. [Editing chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=1895s)
+- At **31:35** he says he prefers making long-form trimming decisions in Premiere Pro. The equivalent on your setup is to cut the explanation in DaVinci Resolve, then use HyperFrames for the shots where graphics do explanatory work. [Editing chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=1895s)
 - At **39:48** he describes review iterations that caught tiny elements, an unintended flash, short reading time and a loop that popped, along with a false alarm. Borrow the defect list and the timestamped comparisons. Use model feedback as leads to check during playback. [Render-review chapter](https://www.youtube.com/watch?v=zsRYYZ0EowE&t=2388s)
 
 The breakdown above comes from the chapter list and auto-generated transcript.
@@ -48,7 +48,7 @@ For the technical videos you liked, Arjay McCandless describes manually trimming
 
 ## Pick the production route
 
-- **Explainer inside a long-form video.** Cut the recorded explanation in Kdenlive. Mark the exact sentence that needs a diagram. Build that 5–15-second insert in HyperFrames, then put it on the main timeline. This is the fastest route for the kind of channel you’ve been exploring.
+- **Explainer inside a long-form video.** Cut the recorded explanation in DaVinci Resolve. Mark the exact sentence that needs a diagram. Build that 5–15-second insert in HyperFrames, then put it on the main timeline. This is the fastest route for the kind of channel you’ve been exploring.
 - **Standalone technical Short.** Record a scratch read, create a beat sheet and build one composition per genuinely different visual setup. Time the finished read first. Use HyperFrames for the whole sequence if its editorial needs are straightforward. Check the framing in the target player with its overlays visible.
 - **Recurring series.** Once two or three episodes have established your visual language, keep reusable components for a request path, code highlight, trace waterfall, or before/after diagram. Feed each component real episode data and design one shot per episode around the insight specific to it.
 
@@ -70,7 +70,7 @@ Keep the main point readable at roughly one-third size. Keep directional movemen
 
 ### 3. Make an animatic
 
-An *animatic* is the rough edit made from timed stills or shapes. In Kdenlive or HyperFrames, block in the three beats below before polishing the motion. Play it at normal speed. If the listener hears the result before they know what they are looking at, move the setup earlier or give it more time.
+An *animatic* is the rough edit made from timed stills or shapes. In DaVinci Resolve or HyperFrames, block in the three beats below before polishing the motion. Play it at normal speed. If the listener hears the result before they know what they are looking at, move the setup earlier or give it more time.
 
 | Time | Viewer’s task | What changes in the example |
 | --- | --- | --- |
@@ -107,7 +107,7 @@ Review in this order:
 1. **Accuracy.** Watch muted and narrate the mechanism yourself. Do the objects, directions and text tell the same story? In this clip the database rail stays idle during the hit.
 2. **Still frames.** At phone size, pause on each settled frame. Look for one clear focal point, readable labels, consistent alignment, and enough time to read the result.
 3. **Motion.** Watch twice at normal speed and step around state changes. At 30 fps, review the frames immediately before, at and after a boundary. Check arrival and departure positions, stray pixels, accidental flashes and jumps. Look at the first and last decoded frames.
-4. **Sound and context.** For the voiced version, judge the cut in Kdenlive with the previous and next shots. The visual cue should line up with the word that gives it meaning. Add a subtle cue at the cache store or payoff only if it helps the beat. Check that speech stays easy to hear.
+4. **Sound and context.** For the voiced version, judge the cut in DaVinci Resolve with the previous and next shots. The visual cue should line up with the word that gives it meaning. Add a subtle cue at the cache store or payoff only if it helps the beat. Check that speech stays easy to hear.
 5. **Viewer check.** Show it once to someone who knows basic programming. Ask “Why was the second request faster?” and “Where did your eye go first?” Fix the biggest issue their answers reveal before adding polish.
 
 A precise note is actionable: “At 6.80 s the old copy is gone, but the eye is still on the right. Recede the database rail by 7.13 s, keep the three boxes anchored, and compare frames 203, 204 and 214.” Keep notes this specific when you point at something in the desktop editor.
@@ -121,7 +121,7 @@ ffprobe -v error -select_streams v:0 \
   -of default=noprint_wrappers=1 cache-hit.mp4
 ```
 
-Bring the MP4 into Kdenlive for the long-form cut. Keep the project source and pinned dependencies alongside the video so you can change the scene after the edit. This exercise uses system fonts, which can vary by machine. Bundle your chosen fonts before setting up reproducible renders for a channel.
+Bring the MP4 into DaVinci Resolve for the long-form cut. Keep the project source and pinned dependencies alongside the video so you can change the scene after the edit. This exercise uses system fonts, which can vary by machine. Bundle your chosen fonts before setting up reproducible renders for a channel.
 
 ### 6. Turn reviews into reusable direction
 

@@ -11,7 +11,7 @@ Read the shot brief, cue sheet and selected style notes. Identify the exact expo
 
 - Inspect the setup, one frame during the explaining move, and the settled payoff. Check both sides of edits, state changes or loop joins that could create flashes or jumps. Watch at normal speed to judge timing. A sampled frame can support a layout note. Use a sequence or playback for a motion claim, and the track or timing marks for spoken sync.
 - Watch the shot muted and ask what a viewer can tell from the pictures. Verify factual values, directional arrows, causal order, labelled assumptions and consistent chart scales against the brief or source. Check that a source snippet is legible and actually proves the adjacent claim.
-- Inspect at intended viewing size and in context when available. Check the presenter and caption areas and whether the eye goes to the key evidence first. Compare successive states for unwanted layout shifts. Flag badges, extra copy or animated effects when they make a specific cue harder to read.
+- Inspect at intended viewing size and, when available, in the DaVinci Resolve cut against the actual narration and neighbouring shots. Check the presenter and caption areas and whether the eye goes to the key evidence first. Compare successive states for unwanted layout shifts. Flag badges, extra copy or animated effects when they make a specific cue harder to read.
 - Identify what caused a weak beat before prescribing a fix. Change the composition if the setup and payoff look too similar. Change timing when the design reads in stills but lands late. Change the evidence when the graphic looks polished but the claim is unsupported.
 
 ## Report and verify changes

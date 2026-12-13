@@ -8,7 +8,7 @@ Use this with the existing [editable scene](compositions/diagram.html), [render]
 
 **What they should remember:** A miss goes to the data source and fills the cache. A later hit is served from that copy.
 
-**Format:** Original full-frame diagram. 1920 × 1080, 30 fps, 14 seconds. The practice edit is silent and uses illustrative time. When placing it in a narrated episode, set in/out from the current NLE cut and record scratch or final cues before retiming. Keep episode timecodes alongside the shot-relative ones below.
+**Format:** Original full-frame diagram. 1920 × 1080, 30 fps, 14 seconds. The practice edit is silent and uses illustrative time. When placing it in a narrated episode, set in/out from the current DaVinci Resolve cut and record scratch or final cues before retiming. Keep episode timecodes alongside the shot-relative ones below.
 
 **Technical framing:** A simplified read-through cache. A real performance claim would need a measured workload, units and the relevant backend and cache conditions.
 
@@ -58,7 +58,7 @@ Use this with the existing [editable scene](compositions/diagram.html), [render]
 # [Shot name]
 - Viewer and question:
 - Claim and source:
-- Editorial in/out, spoken cue and surrounding context:
+- Resolve timeline in/out, spoken cue and surrounding context:
 - Format, aspect ratio and frame rate:
 - Visual reference URL, time range and observed technique:
 - Hero frame and what it proves:

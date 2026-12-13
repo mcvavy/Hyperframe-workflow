@@ -8,7 +8,7 @@ Start from the [local editing vault](editing-vault/README.md). Pick the format, 
 
 | Workflow | What to approve first | What to build and review |
 | --- | --- | --- |
-| Technical insert or presenter overlay | One claim, its spoken cue, a representative frame from the edit, and the payoff still | One HyperFrames shot placed against the actual narration in Kdenlive. For an overlay, reserve the presenter and caption regions and review over the footage. |
+| Technical insert or presenter overlay | One claim, its spoken cue, a representative frame from the edit, and the payoff still | One HyperFrames shot placed against the actual narration in DaVinci Resolve. For an overlay, reserve the presenter and caption regions and review over the footage. |
 | Standalone explainer | The thesis, hero image, visual treatment, approximate duration, and sequence of ideas | One representative scene as a style and pacing test. Once accepted, build the remaining scenes against the same direction. |
 | Reference or effect study | One technique and the relevant timestamp or range | A small original prototype, compared at the setup, action and payoff. A fidelity study on footage we have permission to recreate can use a side-by-side and a sheet of the largest differences. |
 | Audio-reactive graphic | The actual track, the chosen excerpt, and what feature drives the motion | Derive the animation from the audio, then check quiet sections, obvious hits, and the start and end against the track. |
@@ -17,7 +17,7 @@ The first two routes are for channel production. A reference or effect study bui
 
 ## 1. Cut the story and mark the shot
 
-Work from a scratch or edited narration in Kdenlive. Mark the sentence where the viewer needs to see a system, change, or piece of evidence. Copy the source timecode, the insert’s duration, the spoken cue, and a little context on either side into the shot brief. Use a transcript to locate the cue, then verify it against the current take. Keep the shot clock separate from the episode clock. Write who watches it and what they should understand after one watch.
+Work from a scratch or edited narration in DaVinci Resolve. Mark the sentence where the viewer needs to see a system, change, or piece of evidence. Record the Resolve timeline in/out, the insert’s duration, the spoken cue, and a little context on either side in the shot brief. Add source clip timecode when it helps locate the take. Use a transcript to locate the cue, then verify it against the current take. Keep the shot clock separate from the episode clock. Write who watches it and what they should understand after one watch.
 
 Choose the format and treatment independently:
 
@@ -64,7 +64,7 @@ Build from the accepted plan. Use the built-in `hyperframes` skill for authoring
 | --- | --- | --- |
 | Maintain editing memory | Reviewed changes, evidence and the shot format | Proposed vault changes in the right scope |
 | Analyse video | Export, cue sheet and approved stills | Timecoded observations with evidence |
-| Hand off to the editor | Source timecode, aspect ratio, handles if needed, rendered shot | Kdenlive placement and a playback check in context |
+| Hand off to the editor | Resolve timeline in/out, frame rate, aspect ratio, handles if needed, rendered shot | DaVinci Resolve placement and a playback check in context |
 | Break down reference motion | Reference timestamp and material the agent can inspect | Plain-language description of timing, framing and what drives each move |
 | Preview a style | Actual assets, claim and style notes | Comparable setup and payoff stills |
 | Save a style or effect | Approved stills or animation plus the working source | A small style card or reusable component with an example |
