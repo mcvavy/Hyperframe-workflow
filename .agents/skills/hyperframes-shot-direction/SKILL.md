@@ -9,9 +9,10 @@ Read the current brief and the relevant notes in [the project editing vault](../
 
 ## Decide what the viewer should see
 
-1. Identify one claim, the spoken or editorial cue, and the source that supports it. Identify what would become clearer if the audience could see the process. Distinguish measured data from an illustrative model in the graphic itself.
-2. Pick how to explain it. Use a path for movement or an interface boundary, a stable grid for a spatial constraint, a baseline chart for measured change, or a close crop for one source line. For an undecided shot, compare genuinely different explanations using rough frames. A shared-axis timing comparison and a request-path simulation can make different things clear.
-3. Describe the setup and payoff frames. Keep objects in place across states when the differences matter. Define what the first glance should land on, where supporting evidence goes, and what space the actual presenter or captions need. For new treatments, use one representative scene to establish the layout, type, line weights and animation choices.
+1. For filmed material, use the current cut and its timecoded transcript. Take the cue from the exact source range and check it against the spoken line before setting shot timing. For a concept with no recorded take, use the draft line and mark the timing as provisional.
+2. Identify the claim and check the evidence that the picture will imply. Look at the actual demo, code, trace, benchmark or relevant primary source. Mark illustrative values as such in the graphic. Write what the viewer should be able to explain after the shot.
+3. When the visual approach is open, compare up to three different ways of explaining the same claim. A request simulation can show the mechanism, an annotated trace can show evidence, and a shared-axis comparison can show magnitude when measured timings exist. Keep the narration and available evidence constant. Show each approach as a rough hero frame or a short animatic and state what becomes clear, what detail is lost, and what asset is needed. Use the editor's selection when they want to choose. If the brief already specifies an approach or delegates the choice, proceed with it and give the reason.
+4. Describe the selected setup and payoff. Keep objects in place across states when the differences matter. Define the visual priority, supporting evidence and actual presenter or caption space. For a new treatment, use one representative scene to establish the layout, type, line weights and motion before expanding it.
 
 ## Translate reference into direction
 

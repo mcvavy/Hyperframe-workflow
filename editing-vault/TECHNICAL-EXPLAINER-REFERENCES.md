@@ -16,4 +16,16 @@ Use expressive headings when they suit the episode and keep supporting labels an
 
 Consider a short scene before inventing a whole visual system. For the cache demo, compare the two request paths with the same actors anchored throughout. During the miss, show the database round trip and then the new cached state. During the hit, have the request stop at the cache and hold the resulting route. A real latency claim would need a measured result and its conditions. [Worked cache shot](../CACHE-SHOT.md)
 
-McCandless describes recording and trimming first, transcribing, researching the subject, generating several genuinely different concepts, and selecting or combining the results. His post describes a Remotion-based workflow. Our HyperFrames skills adopt the sequence of decisions and use our own designs. [McCandless on his production process](https://www.linkedin.com/posts/arjay-mccandless-9178b4198_people-literally-screen-record-the-graphics-activity-7444388386213175297-nZEZ)
+## Borrowing the production sequence
+
+McCandless describes recording and trimming his footage first. He has Claude Code transcribe it with Whisper and research the topic, then uses a custom Remotion skill to build three graphical treatments. He reviews the versions himself and sometimes combines ideas. In HyperFrames, we can make the selection while the alternatives are still rough frames or animatics. Use the edited narration and the same evidence in every comparison, then animate the selected idea. [McCandless on his production process](https://www.linkedin.com/posts/arjay-mccandless-9178b4198_people-literally-screen-record-the-graphics-activity-7444388386213175297-nZEZ)
+
+For the cache shot, each of these concepts addresses the same claim at a different level.
+
+| Approach | What the viewer sees | What it needs |
+| --- | --- | --- |
+| Request simulation | A miss goes to the database. A hit uses the path between the client and cache. | The verified request flow and an original diagram. |
+| Annotated trace | Two real requests with the cache result and database call identified on the trace. | A trace from our demo that actually shows both outcomes. |
+| Timing comparison | Two runs on the same time axis, with the avoided round trip visible in context. | Measured durations and test conditions for a performance claim, or clearly marked illustrative timing for a teaching model. |
+
+The existing cache exercise uses the request simulation because the verified teaching point is the route change. A trace could add corroboration in a filmed demo with actual trace data.
