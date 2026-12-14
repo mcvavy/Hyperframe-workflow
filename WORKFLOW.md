@@ -23,6 +23,8 @@ Record the narration or A-roll and make a rough cut in DaVinci Resolve. For timi
 
 Put the Resolve timeline in/out, insert duration, exact spoken cue, and a little context on either side in the shot brief. Record the cut version if timing may change. Keep the shot clock separate from the episode clock. For example, if the insert starts at 01:12.00 and you say “stores a copy” at 01:16.50, the HyperFrames cue lands at 4.50 seconds within the shot. Write who watches it and what they should understand after one watch.
 
+For a standalone technical explainer, plan the question, mechanism, payoff and real example in that order when it suits the story. For an animated diagram, add a source, destination, route and arrival state to the cues for the key transfers. The [Amigoscode study](editing-vault/AMIGOSCODE-STUDY.md) shows how to do this with the cache shot and how to reuse the approved material for a static companion or carousel.
+
 Choose the format and treatment independently:
 
 | Format | Where to start |

@@ -24,6 +24,8 @@ Transfer techniques to original assets and the user's own topic. For example, pa
 
 ## Specify the motion
 
+- For an animated system flow, define the actors and labelled routes first. Add each important transfer to the cue sheet with a source, destination, departure, arrival and the resulting state. Tie the state change to the same GSAP cue as the arrival unless the system behaviour calls for a delay. See the [cache example](../../../editing-vault/AMIGOSCODE-STUDY.md#2-plan-the-movement-as-events-on-a-stable-diagram).
+- For a standalone technical explainer, sequence the question, mechanism, visible payoff and a real example when it adds value. Budget reading time for the payoff before adding supporting scenes. In an insert, use the surrounding narration to establish the question.
 - Give each cue one dominant visual change. Add a second element when it directly supports the same claim, such as highlighting one source line as its matching route becomes active.
 - Keep coordinates stable across comparisons. Keep a common axis when comparing values and label units and baseline as appropriate. Fade context just enough to give the current evidence priority.
 - Choose an ease to describe the event. A packet can travel at constant speed. A cursor that arrives at a target can ease into the stop. Hold the outcome long enough to compare it. Use a plain cut when the next shot brings a new subject.
@@ -33,6 +35,7 @@ When presenting the plan, return the claim and source, the setup and payoff, the
 
 ## Upstream and updates
 
+- The timed flow schedule and payoff-led sequence adapt [Amigoscode’s reviewed scene contract](https://github.com/amigoscode/skills/blob/acf54fc1f107c1313305753ccca73e4778344d48/skills/flows-diagram/references/scene-contract.md) and [explainer skill](https://github.com/amigoscode/skills/blob/acf54fc1f107c1313305753ccca73e4778344d48/skills/explainer-video/SKILL.md). Check the [current flow contract](https://github.com/amigoscode/skills/blob/main/skills/flows-diagram/references/scene-contract.md) and [current explainer skill](https://github.com/amigoscode/skills/blob/main/skills/explainer-video/SKILL.md) before revising the guidance.
 - Transcript-led coverage and the choice between an insert, an overlay and A-roll alone were adapted from [Herk Edit Kit at the reviewed revision](https://github.com/nateherkai/herk-edit-kit/blob/10511e5af86fc47756ea89803b397422e2d89284/.agents/skills/hyperframes-video-beats/SKILL.md). Check [the current skill](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-video-beats/SKILL.md).
 - Checking shot lengths and neighbouring edits after a revision was adapted from [Video Spec Builder at the reviewed revision](https://github.com/feicaiclub/video-spec-builder/blob/9e73275b35e827b8f7af4bca900790909d86e63e/references/workflow-iteration.md). Check [the current workflow](https://github.com/feicaiclub/video-spec-builder/blob/main/references/workflow-iteration.md).
 - Claim provenance was adapted from [Tech to Motion at the reviewed revision](https://github.com/georgesmomo/tech-to-motion/tree/c59cfabf75650531aac5a27e7e79f6fc76e4d6ee/skills/tech-to-motion). Check [the upstream project](https://github.com/georgesmomo/tech-to-motion).
